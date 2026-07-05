@@ -1,0 +1,108 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-07-02T14:34:23.467584",
+  "total_chapters_target": 650,
+  "total_volumes": 7,
+  "current_chapter": 1,
+  "current_volume": 1,
+  "progress_percent": 0.15,
+  "volumes": [
+    {
+      "volume": 1,
+      "title": "魔法石之年（一年级）",
+      "chapter_range": [
+        1,
+        85
+      ],
+      "core_conflict": "待补充",
+      "must_not_reveal": [],
+      "must_achieve": [],
+      "foreshadows_to_plant": []
+    },
+    {
+      "volume": 2,
+      "title": "密室之年（二年级）",
+      "chapter_range": [
+        86,
+        170
+      ],
+      "core_conflict": "待补充",
+      "must_not_reveal": [],
+      "must_achieve": [],
+      "foreshadows_to_plant": []
+    },
+    {
+      "volume": 3,
+      "title": "囚徒之年（三年级）",
+      "chapter_range": [
+        171,
+        255
+      ],
+      "core_conflict": "待补充",
+      "must_not_reveal": [],
+      "must_achieve": [],
+      "foreshadows_to_plant": []
+    },
+    {
+      "volume": 4,
+      "title": "火焰杯之年（四年级）",
+      "chapter_range": [
+        256,
+        340
+      ],
+      "core_conflict": "待补充",
+      "must_not_reveal": [],
+      "must_achieve": [],
+      "foreshadows_to_plant": []
+    },
+    {
+      "volume": 5,
+      "title": "凤凰社之年（五年级）",
+      "chapter_range": [
+        341,
+        425
+      ],
+      "core_conflict": "待补充",
+      "must_not_reveal": [],
+      "must_achieve": [],
+      "foreshadows_to_plant": []
+    },
+    {
+      "volume": 6,
+      "title": "混血王子之年（六年级）",
+      "chapter_range": [
+        426,
+        510
+      ],
+      "core_conflict": "待补充",
+      "must_not_reveal": [],
+      "must_achieve": [],
+      "foreshadows_to_plant": []
+    },
+    {
+      "volume": 7,
+      "title": "死亡圣器之年（七年级）",
+      "chapter_range": [
+        511,
+        600
+      ],
+      "core_conflict": "待补充",
+      "must_not_reveal": [],
+      "must_achieve": [],
+      "foreshadows_to_plant": []
+    }
+  ],
+  "global_forbidden_reveals": [
+    "终极BOSS身份"
+  ],
+  "mandatory_tension": "至少保留一个未解决冲突进入下一章",
+  "current_node": {
+    "volume": 1,
+    "chapter": 1,
+    "allowed_plot_range": "当前卷允许推进区间：第1-85章的卷内冲突，不得提前收束终局主线",
+    "forbidden_reveals": [
+      "终极BOSS身份"
+    ],
+    "mandatory_tension": "至少保留一个未解决冲突进入下一章"
+  }
+}

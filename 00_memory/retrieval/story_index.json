@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-07-02 14:34:34",
+  "project_root": "C:\\Users\\Administrator\\AppData\\Roaming\\TRAE SOLO CN\\ModularData\\ai-agent\\work-mode-projects\\6a4601ce99e6e6733ca33a5b\\hp-card-novel",
+  "chapter_count": 1,
+  "reused_docs": 0,
+  "rebuilt_docs": 1,
+  "cleaned_meta_files": 0,
+  "character_sig": "7baa9950f8c7a889",
+  "docs": [
+    {
+      "chapter_file": "第1章-开篇待写.md",
+      "chapter_path": "C:\\Users\\Administrator\\AppData\\Roaming\\TRAE SOLO CN\\ModularData\\ai-agent\\work-mode-projects\\6a4601ce99e6e6733ca33a5b\\hp-card-novel\\03_manuscript\\第1章-开篇待写.md",
+      "chapter_no": 1,
+      "mtime": 1782973800.4892485,
+      "summary": "# 第1章 开篇 <!-- NOVEL_FLOW_STUB --> ## 本章目标 - 建立主角目标：探索魔法本质，收集卡牌变强，解开系统与诸天穿越的秘密 - 落地核心冲突：在哈利波特原著主线中保持自我成长路径，同时应对系统任务与诸天副本的挑战，最终揭开卡牌系统与诸天穿越的真相 ## 场景草图 - 起始地点： - 冲突触发点： - 章末钩子： ## 正文 [待写]",
+      "entities": [
+        "卡牌系统"
+      ],
+      "keywords": [
+        "系统",
+        "与诸",
+        "诸天",
+        "与诸天",
+        "目标",
+        "卡牌",
+        "统与",
+        "天穿",
+        "穿越",
+        "越的",
+        "系统与",
+        "统与诸",
+        "诸天穿",
+        "天穿越",
+        "穿越的",
+        "系统与诸",
+        "统与诸天",
+        "与诸天穿",
+        "诸天穿越",
+        "天穿越的"
+      ],
+      "meta_file": "C:\\Users\\Administrator\\AppData\\Roaming\\TRAE SOLO CN\\ModularData\\ai-agent\\work-mode-projects\\6a4601ce99e6e6733ca33a5b\\hp-card-novel\\00_memory\\retrieval\\chapter_meta\\第1章-开篇待写.meta.json",
+      "events": [
+        "冲突",
+        "真相",
+        "穿越",
+        "秘密"
+      ],
+      "locations": [],
+      "foreshadow_refs": [],
+      "conflict_level": "medium"
+    }
+  ]
+}
