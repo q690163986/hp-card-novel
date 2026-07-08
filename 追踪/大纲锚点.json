@@ -1,11 +1,11 @@
 {
   "version": "1.2",
-  "updated_at": "2026-07-06",
+  "updated_at": "2026-07-08",
   "total_chapters_target": 650,
   "total_volumes": 7,
-  "current_chapter": 5,
+  "current_chapter": 6,
   "current_volume": 1,
-  "progress_percent": 0.77,
+  "progress_percent": 0.92,
   "volumes": [
     {
       "volume": 1,
@@ -19,14 +19,15 @@
   ],
   "current_node": {
     "volume": 1,
-    "chapter": 5,
-    "completed_chapters": [1, 2, 3, 4, 5],
+    "chapter": 6,
+    "completed_chapters": [1, 2, 3, 4, 5, 6],
     "chapter_titles": {
       "1": "死亡与新生",
       "2": "半年",
       "3": "猫头鹰邮差",
       "4": "书册与献祭",
-      "5": "麦格教授"
+      "5": "麦格教授",
+      "6": "国王十字车站"
     },
     "allowed_plot_range": "卷内冲突，不得提前收束终局主线",
     "forbidden_reveals": ["终极BOSS身份", "万界卡牌录真相"],
